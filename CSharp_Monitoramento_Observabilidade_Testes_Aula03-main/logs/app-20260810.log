@@ -1,0 +1,266 @@
+2026-08-10 17:30:41.209 -03:00 [INF] Now listening on: https://localhost:7290
+2026-08-10 17:30:41.244 -03:00 [INF] Now listening on: http://localhost:5290
+2026-08-10 17:30:41.254 -03:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-08-10 17:30:41.346 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-10 17:30:41.348 -03:00 [INF] Hosting environment: Development
+2026-08-10 17:30:41.349 -03:00 [INF] Content root path: C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main
+2026-08-10 17:30:41.948 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.html - null null
+2026-08-10 17:30:42.184 -03:00 [INF] HTTP GET /swagger/index.html responded 304 in 55.8628 ms
+2026-08-10 17:30:42.193 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.html - 304 null null 253.4769ms
+2026-08-10 17:30:42.205 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - null null
+2026-08-10 17:30:42.205 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-10 17:30:42.206 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - null null
+2026-08-10 17:30:42.205 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.css - null null
+2026-08-10 17:30:42.205 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.js - null null
+2026-08-10 17:30:42.230 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-10 17:30:42.234 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_vs/browserLink - null null
+2026-08-10 17:30:42.254 -03:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.5073 ms
+2026-08-10 17:30:42.260 -03:00 [INF] HTTP GET /swagger/index.css responded 304 in 10.0497 ms
+2026-08-10 17:30:42.260 -03:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 23.3297 ms
+2026-08-10 17:30:42.260 -03:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 20.5719 ms
+2026-08-10 17:30:42.260 -03:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 14.1451 ms
+2026-08-10 17:30:42.294 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.css - 304 null null 88.6413ms
+2026-08-10 17:30:42.264 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.js - 304 null null 58.6592ms
+2026-08-10 17:30:42.297 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - 304 null null 92.2574ms
+2026-08-10 17:30:42.297 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 90.1015ms
+2026-08-10 17:30:42.300 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - 304 null null 95.1239ms
+2026-08-10 17:30:42.303 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - 304 null null 97.1208ms
+2026-08-10 17:30:42.349 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_vs/browserLink - 200 null text/javascript; charset=UTF-8 115.8499ms
+2026-08-10 17:30:42.380 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - null null
+2026-08-10 17:30:42.390 -03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 6.1642 ms
+2026-08-10 17:30:42.393 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.7191ms
+2026-08-10 17:30:56.315 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 17:30:56.332 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 17:30:56.354 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 17:30:56.358 -03:00 [INF] HTTP GET /health responded 200 in 33.1430 ms
+2026-08-10 17:30:56.361 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 200 null text/plain 46.7173ms
+2026-08-10 17:30:56.383 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/favicon.ico - null null
+2026-08-10 17:30:56.387 -03:00 [INF] HTTP GET /favicon.ico responded 404 in 0.4036 ms
+2026-08-10 17:30:56.390 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/favicon.ico - 404 0 null 6.9397ms
+2026-08-10 17:30:56.395 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7290/favicon.ico, Response status code: 404
+2026-08-10 17:31:39.161 -03:00 [INF] Request starting HTTP/2 POST https://localhost:7290/api/produtos - application/json 54
+2026-08-10 17:31:39.165 -03:00 [INF] Executing endpoint 'HTTP: POST /api/produtos'
+2026-08-10 17:31:39.186 -03:00 [INF] Tentando cadastrar produto: teste
+2026-08-10 17:31:39.209 -03:00 [ERR] Erro de validação ao cadastrar produto: O preço do produto deve ser maior que zero. (Parameter 'preco')
+System.ArgumentException: O preço do produto deve ser maior que zero. (Parameter 'preco')
+   at AulasCSharp.Dominio.Entidades.Produto.Validar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 49
+   at AulasCSharp.Dominio.Entidades.Produto..ctor(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 23
+   at AulasCSharp.Aplicacao.Servicos.ProdutoServico.Criar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Aplicação\Servicos\ProdutoServico.cs:line 33
+   at Program.<>c.<<Main>$>b__0_2(CriarProdutoRequest request, IProdutoServico servico, ILogger`1 logger) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Program.cs:line 122
+2026-08-10 17:31:39.243 -03:00 [INF] Setting HTTP status code 400.
+2026-08-10 17:31:39.249 -03:00 [INF] Writing value of type '<>f__AnonymousType1`1' as Json.
+2026-08-10 17:31:39.252 -03:00 [INF] Executed endpoint 'HTTP: POST /api/produtos'
+2026-08-10 17:31:39.255 -03:00 [INF] HTTP POST /api/produtos responded 400 in 89.5959 ms
+2026-08-10 17:31:39.257 -03:00 [INF] Request finished HTTP/2 POST https://localhost:7290/api/produtos - 400 null application/json; charset=utf-8 96.4275ms
+2026-08-10 19:19:19.777 -03:00 [INF] Now listening on: https://localhost:7290
+2026-08-10 19:19:19.816 -03:00 [INF] Now listening on: http://localhost:5290
+2026-08-10 19:19:19.826 -03:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-08-10 19:19:19.946 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-10 19:19:19.948 -03:00 [INF] Hosting environment: Development
+2026-08-10 19:19:19.950 -03:00 [INF] Content root path: C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main
+2026-08-10 19:19:21.517 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.html - null null
+2026-08-10 19:19:21.837 -03:00 [INF] HTTP GET /swagger/index.html responded 304 in 86.9209 ms
+2026-08-10 19:19:21.849 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.html - 304 null null 350.0521ms
+2026-08-10 19:19:21.874 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - null null
+2026-08-10 19:19:21.874 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-10 19:19:21.874 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.css - null null
+2026-08-10 19:19:21.907 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.js - null null
+2026-08-10 19:19:21.874 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - null null
+2026-08-10 19:19:21.931 -03:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.8490 ms
+2026-08-10 19:19:21.874 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-10 19:19:21.944 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.js - 304 null null 69.6012ms
+2026-08-10 19:19:21.908 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_vs/browserLink - null null
+2026-08-10 19:19:21.963 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 89.0245ms
+2026-08-10 19:19:21.970 -03:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 12.7292 ms
+2026-08-10 19:19:21.970 -03:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 33.7340 ms
+2026-08-10 19:19:21.970 -03:00 [INF] HTTP GET /swagger/index.css responded 304 in 43.7082 ms
+2026-08-10 19:19:21.970 -03:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 55.8064 ms
+2026-08-10 19:19:21.985 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - 304 null null 111.0041ms
+2026-08-10 19:19:21.991 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - 304 null null 117.4556ms
+2026-08-10 19:19:21.999 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.css - 304 null null 125.216ms
+2026-08-10 19:19:22.005 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - 304 null null 131.1746ms
+2026-08-10 19:19:22.058 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_vs/browserLink - 200 null text/javascript; charset=UTF-8 149.7747ms
+2026-08-10 19:19:22.209 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - null null
+2026-08-10 19:19:22.228 -03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 14.2930 ms
+2026-08-10 19:19:22.233 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.0109ms
+2026-08-10 19:19:34.501 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:19:34.515 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:19:34.528 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 1.7145ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:19:34.542 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:19:34.545 -03:00 [ERR] HTTP GET /health responded 503 in 35.4171 ms
+2026-08-10 19:19:34.549 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 48.0048ms
+2026-08-10 19:19:34.572 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/favicon.ico - null null
+2026-08-10 19:19:34.576 -03:00 [INF] HTTP GET /favicon.ico responded 404 in 0.2317 ms
+2026-08-10 19:19:34.579 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/favicon.ico - 404 0 null 6.7779ms
+2026-08-10 19:19:34.584 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7290/favicon.ico, Response status code: 404
+2026-08-10 19:19:53.687 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:19:53.693 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:19:53.697 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:19:53.699 -03:00 [INF] HTTP GET /health responded 200 in 5.6909 ms
+2026-08-10 19:19:53.702 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 200 null text/plain 14.2828ms
+2026-08-10 19:19:55.064 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:19:55.069 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:19:55.072 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:19:55.074 -03:00 [INF] HTTP GET /health responded 200 in 4.2516 ms
+2026-08-10 19:19:55.076 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 200 null text/plain 12.5378ms
+2026-08-10 19:20:19.073 -03:00 [INF] Now listening on: https://localhost:7290
+2026-08-10 19:20:19.119 -03:00 [INF] Now listening on: http://localhost:5290
+2026-08-10 19:20:19.129 -03:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-08-10 19:20:19.256 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-10 19:20:19.257 -03:00 [INF] Hosting environment: Development
+2026-08-10 19:20:19.259 -03:00 [INF] Content root path: C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main
+2026-08-10 19:20:19.654 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.html - null null
+2026-08-10 19:20:19.844 -03:00 [INF] HTTP GET /swagger/index.html responded 304 in 58.4582 ms
+2026-08-10 19:20:19.854 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.html - 304 null null 207.3768ms
+2026-08-10 19:20:19.866 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.js - null null
+2026-08-10 19:20:19.866 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-10 19:20:19.866 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.css - null null
+2026-08-10 19:20:19.866 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - null null
+2026-08-10 19:20:19.875 -03:00 [INF] HTTP GET /swagger/index.js responded 304 in 1.5053 ms
+2026-08-10 19:20:19.866 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - null null
+2026-08-10 19:20:19.918 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.js - 304 null null 52.6692ms
+2026-08-10 19:20:19.868 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-10 19:20:19.869 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_vs/browserLink - null null
+2026-08-10 19:20:19.930 -03:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 55.3585 ms
+2026-08-10 19:20:19.930 -03:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 8.1995 ms
+2026-08-10 19:20:19.930 -03:00 [INF] HTTP GET /swagger/index.css responded 304 in 17.2138 ms
+2026-08-10 19:20:19.936 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - 304 null null 70.2792ms
+2026-08-10 19:20:19.930 -03:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 14.6145 ms
+2026-08-10 19:20:19.939 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - 304 null null 73.5939ms
+2026-08-10 19:20:19.942 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.css - 304 null null 76.7581ms
+2026-08-10 19:20:19.944 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 76.1738ms
+2026-08-10 19:20:19.948 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - 304 null null 83.1606ms
+2026-08-10 19:20:19.972 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_vs/browserLink - 200 null text/javascript; charset=UTF-8 102.9243ms
+2026-08-10 19:20:20.088 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - null null
+2026-08-10 19:20:20.099 -03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 7.1336 ms
+2026-08-10 19:20:20.102 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.8405ms
+2026-08-10 19:20:26.304 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:26.324 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:26.336 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 1.3845ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:26.349 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:26.352 -03:00 [ERR] HTTP GET /health responded 503 in 35.8031 ms
+2026-08-10 19:20:26.355 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 51.0317ms
+2026-08-10 19:20:26.376 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/favicon.ico - null null
+2026-08-10 19:20:26.379 -03:00 [INF] HTTP GET /favicon.ico responded 404 in 0.2230 ms
+2026-08-10 19:20:26.381 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/favicon.ico - 404 0 null 5.5135ms
+2026-08-10 19:20:26.386 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7290/favicon.ico, Response status code: 404
+2026-08-10 19:20:28.853 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:28.859 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:28.861 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 0.0728ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:28.865 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:28.867 -03:00 [ERR] HTTP GET /health responded 503 in 7.9419 ms
+2026-08-10 19:20:28.869 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 16.3253ms
+2026-08-10 19:20:29.079 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:29.083 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:29.085 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 0.0027ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:29.088 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:29.090 -03:00 [ERR] HTTP GET /health responded 503 in 7.0151 ms
+2026-08-10 19:20:29.093 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 14.5958ms
+2026-08-10 19:20:29.214 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:29.218 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:29.220 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 0.0027ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:29.223 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:29.224 -03:00 [ERR] HTTP GET /health responded 503 in 6.1663 ms
+2026-08-10 19:20:29.227 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 12.7391ms
+2026-08-10 19:20:29.360 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:29.365 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:29.367 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 0.0032ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:29.369 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:29.371 -03:00 [ERR] HTTP GET /health responded 503 in 6.8482 ms
+2026-08-10 19:20:29.374 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 13.4376ms
+2026-08-10 19:20:29.488 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/health - null null
+2026-08-10 19:20:29.492 -03:00 [INF] Executing endpoint 'Health checks'
+2026-08-10 19:20:29.494 -03:00 [ERR] Health check banco_dados with status "Unhealthy" completed after 0.0041ms with message 'Falha ao conectar no Banco de Dados (Oracle/MongoDB).'
+2026-08-10 19:20:29.497 -03:00 [INF] Executed endpoint 'Health checks'
+2026-08-10 19:20:29.499 -03:00 [ERR] HTTP GET /health responded 503 in 6.5118 ms
+2026-08-10 19:20:29.501 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/health - 503 null text/plain 13.1523ms
+2026-08-10 19:22:33.405 -03:00 [INF] Now listening on: https://localhost:7290
+2026-08-10 19:22:33.455 -03:00 [INF] Now listening on: http://localhost:5290
+2026-08-10 19:22:33.467 -03:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-08-10 19:22:33.634 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-10 19:22:33.636 -03:00 [INF] Hosting environment: Development
+2026-08-10 19:22:33.637 -03:00 [INF] Content root path: C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main
+2026-08-10 19:22:34.175 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.html - null null
+2026-08-10 19:22:34.384 -03:00 [INF] HTTP GET /swagger/index.html responded 304 in 64.5472 ms
+2026-08-10 19:22:34.395 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.html - 304 null null 225.8982ms
+2026-08-10 19:22:34.409 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - null null
+2026-08-10 19:22:34.409 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.css - null null
+2026-08-10 19:22:34.409 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - null null
+2026-08-10 19:22:34.436 -03:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 22.5776 ms
+2026-08-10 19:22:34.436 -03:00 [INF] HTTP GET /swagger/index.css responded 304 in 20.3585 ms
+2026-08-10 19:22:34.436 -03:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 14.6401 ms
+2026-08-10 19:22:34.439 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - 304 null null 30.3558ms
+2026-08-10 19:22:34.441 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.css - 304 null null 32.5835ms
+2026-08-10 19:22:34.443 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-10 19:22:34.444 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - 304 null null 35.1504ms
+2026-08-10 19:22:34.448 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.js - null null
+2026-08-10 19:22:34.461 -03:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 4.4115 ms
+2026-08-10 19:22:34.461 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-10 19:22:34.470 -03:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.7190 ms
+2026-08-10 19:22:34.473 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - 304 null null 29.0491ms
+2026-08-10 19:22:34.481 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.js - 304 null null 33.6918ms
+2026-08-10 19:22:34.493 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 32.5002ms
+2026-08-10 19:22:34.504 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_vs/browserLink - null null
+2026-08-10 19:22:34.542 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.6271ms
+2026-08-10 19:22:34.585 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - null null
+2026-08-10 19:22:34.596 -03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 7.5912 ms
+2026-08-10 19:22:34.599 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.577ms
+2026-08-10 19:22:58.791 -03:00 [INF] Request starting HTTP/2 POST https://localhost:7290/api/produtos - application/json 54
+2026-08-10 19:22:58.801 -03:00 [INF] Executing endpoint 'HTTP: POST /api/produtos'
+2026-08-10 19:22:58.826 -03:00 [INF] Tentando cadastrar produto: teste
+2026-08-10 19:22:58.847 -03:00 [ERR] Erro de validação ao cadastrar produto: O preço do produto deve ser maior que zero. (Parameter 'preco')
+System.ArgumentException: O preço do produto deve ser maior que zero. (Parameter 'preco')
+   at AulasCSharp.Dominio.Entidades.Produto.Validar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 49
+   at AulasCSharp.Dominio.Entidades.Produto..ctor(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 23
+   at AulasCSharp.Aplicacao.Servicos.ProdutoServico.Criar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Aplicação\Servicos\ProdutoServico.cs:line 33
+   at Program.<>c.<<Main>$>b__0_2(CriarProdutoRequest request, IProdutoServico servico, ILogger`1 logger) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Program.cs:line 127
+2026-08-10 19:22:58.879 -03:00 [INF] Setting HTTP status code 400.
+2026-08-10 19:22:58.885 -03:00 [INF] Writing value of type '<>f__AnonymousType1`1' as Json.
+2026-08-10 19:22:58.888 -03:00 [INF] Executed endpoint 'HTTP: POST /api/produtos'
+2026-08-10 19:22:58.890 -03:00 [INF] HTTP POST /api/produtos responded 400 in 94.1083 ms
+2026-08-10 19:22:58.892 -03:00 [INF] Request finished HTTP/2 POST https://localhost:7290/api/produtos - 400 null application/json; charset=utf-8 100.9019ms
+2026-08-10 19:25:52.886 -03:00 [INF] Now listening on: https://localhost:7290
+2026-08-10 19:25:52.958 -03:00 [INF] Now listening on: http://localhost:5290
+2026-08-10 19:25:52.968 -03:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-08-10 19:25:53.073 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-10 19:25:53.075 -03:00 [INF] Hosting environment: Development
+2026-08-10 19:25:53.076 -03:00 [INF] Content root path: C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main
+2026-08-10 19:25:53.857 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.html - null null
+2026-08-10 19:25:54.092 -03:00 [INF] HTTP GET /swagger/index.html responded 304 in 81.6387 ms
+2026-08-10 19:25:54.105 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.html - 304 null null 256.8443ms
+2026-08-10 19:25:54.119 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-10 19:25:54.119 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - null null
+2026-08-10 19:25:54.119 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - null null
+2026-08-10 19:25:54.119 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.css - null null
+2026-08-10 19:25:54.119 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-10 19:25:54.121 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/index.js - null null
+2026-08-10 19:25:54.123 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/_vs/browserLink - null null
+2026-08-10 19:25:54.177 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 58.1254ms
+2026-08-10 19:25:54.180 -03:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.9994 ms
+2026-08-10 19:25:54.190 -03:00 [INF] HTTP GET /swagger/index.css responded 304 in 19.2434 ms
+2026-08-10 19:25:54.190 -03:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 57.3605 ms
+2026-08-10 19:25:54.190 -03:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 24.9633 ms
+2026-08-10 19:25:54.190 -03:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 14.3231 ms
+2026-08-10 19:25:54.191 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.js - 304 null null 69.4988ms
+2026-08-10 19:25:54.195 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/index.css - 304 null null 76.3182ms
+2026-08-10 19:25:54.198 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-bundle.js - 304 null null 78.9052ms
+2026-08-10 19:25:54.201 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui.css - 304 null null 82.4312ms
+2026-08-10 19:25:54.205 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/swagger-ui-standalone-preset.js - 304 null null 85.0265ms
+2026-08-10 19:25:54.238 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/_vs/browserLink - 200 null text/javascript; charset=UTF-8 114.3615ms
+2026-08-10 19:25:54.278 -03:00 [INF] Request starting HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - null null
+2026-08-10 19:25:54.292 -03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 9.3880 ms
+2026-08-10 19:25:54.295 -03:00 [INF] Request finished HTTP/2 GET https://localhost:7290/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.9576ms
+2026-08-10 19:26:08.537 -03:00 [INF] Request starting HTTP/2 POST https://localhost:7290/api/produtos - application/json 53
+2026-08-10 19:26:08.546 -03:00 [INF] Executing endpoint 'HTTP: POST /api/produtos'
+2026-08-10 19:26:08.564 -03:00 [INF] Tentando cadastrar produto: teste
+2026-08-10 19:26:08.580 -03:00 [ERR] Erro de validação ao cadastrar produto: O preço do produto deve ser maior que zero. (Parameter 'preco')
+System.ArgumentException: O preço do produto deve ser maior que zero. (Parameter 'preco')
+   at AulasCSharp.Dominio.Entidades.Produto.Validar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 49
+   at AulasCSharp.Dominio.Entidades.Produto..ctor(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Dominio\Entidades\Produto.cs:line 23
+   at AulasCSharp.Aplicacao.Servicos.ProdutoServico.Criar(String nome, Decimal preco, Int32 estoque) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Aplicação\Servicos\ProdutoServico.cs:line 33
+   at Program.<>c.<<Main>$>b__0_2(CriarProdutoRequest request, IProdutoServico servico, ILogger`1 logger) in C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\Program.cs:line 127
+2026-08-10 19:26:08.602 -03:00 [INF] Setting HTTP status code 400.
+2026-08-10 19:26:08.608 -03:00 [INF] Writing value of type '<>f__AnonymousType1`1' as Json.
+2026-08-10 19:26:08.611 -03:00 [INF] Executed endpoint 'HTTP: POST /api/produtos'
+2026-08-10 19:26:08.614 -03:00 [INF] HTTP POST /api/produtos responded 400 in 71.9680 ms
+2026-08-10 19:26:08.616 -03:00 [INF] Request finished HTTP/2 POST https://localhost:7290/api/produtos - 400 null application/json; charset=utf-8 79.0132ms

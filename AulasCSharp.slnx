@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/AulasCSharp.Tests.Unit/AulasCSharp.Tests.Unit.csproj" />
+  </Folder>
+  <Project Path="CSharp_Monitoramento_Observabilidade_Testes_Aula03-main/AulasCSharp.csproj" />
+</Solution>

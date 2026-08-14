@@ -1,0 +1,138 @@
+﻿// Importa os DTOs da camada de aplicação
+using AulasCSharp.Aplicacao.Dtos;
+
+// Importa os serviços da camada de aplicação
+using AulasCSharp.Aplicacao.Servicos;
+
+// Importa os contratos de interface do domínio
+using AulasCSharp.Dominio.Interfaces;
+
+// Importa as implementações da camada de infraestrutura
+using AulasCSharp.Infraestrutura.Repositorios;
+
+using AulasCSharp.Aplicacao.Middlewares;   // 🟢 [NOVO - AULA 02]
+using AulasCSharp.Infraestrutura.Health;   // 🟢 [NOVO - AULA 02]
+using Microsoft.AspNetCore.Diagnostics.HealthChecks; // 🟢 [NOVO - AULA 02]
+using Serilog;                            // 🟢 [NOVO - AULA 02]
+
+// Inicializa o construtor da aplicação Web ASP.NET Core
+var builder = WebApplication.CreateBuilder(args);
+
+// CONFIGURAÇÃO DO SERILOG (🟢 NOVO - AULA 02)
+
+Log.Logger = new LoggerConfiguration()
+    .MinimumLevel.Information()
+    .Enrich.FromLogContext()
+    .WriteTo.Console(outputTemplate: "[{Timestamp:HH:mm:ss} {Level:u3}] [{CorrelationId}] {Message:lj}{NewLine}{Exception}")
+    .WriteTo.File("logs/app-.log", rollingInterval: RollingInterval.Day)
+    .CreateLogger();
+
+builder.Host.UseSerilog(); // 🟢 [NOVO - AULA 02] Substitui o logger padrão pelo Serilog
+
+
+// Habilita a leitura de metadados das rotas para gerar documentação OpenAPI
+builder.Services.AddEndpointsApiExplorer();
+
+// Adiciona o serviço gerador de interface gráfica e documentação do Swagger
+builder.Services.AddSwaggerGen();
+
+// Registra a implementação do repositório como Singleton (mantém dados salvos na memória durante toda a execução da API)
+builder.Services.AddSingleton<IProdutoRepositorio, ProdutoRepositorio>();
+
+// Registra o serviço da aplicação como Scoped (instância nova criada a cada requisição HTTP recebida)
+builder.Services.AddScoped<IProdutoServico, ProdutoServico>();
+
+// 4. REGISTRO DOS HEALTH CHECKS (🟢 NOVO - AULA 02)
+// ============================================================================
+builder.Services.AddHealthChecks()
+    .AddCheck<BancoDadosHealthCheck>("banco_dados");
+
+// Constrói e inicializa a aplicação com as dependências e configurações registradas
+var app = builder.Build();
+
+// ============================================================================
+// MIDDLEWARES (🟢 NOVO - AULA 02 / 🔹 MANTIDO DA AULA 01)
+// ============================================================================
+app.UseSerilogRequestLogging();                 // 🟢 [NOVO - AULA 02]
+app.UseMiddleware<CorrelationIdMiddleware>();   // 🟢 [NOVO - AULA 02]
+
+if (app.Environment.IsDevelopment())           // 🔹 [MANTIDO DA AULA 01]
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();                      // 🔹 [MANTIDO DA AULA 01]
+
+// ============================================================================
+// ENDPOINT DE HEALTH CHECK (🟢 NOVO - AULA 02)
+// ============================================================================
+app.MapHealthChecks("/health");
+
+
+// Verifica se o ambiente de execução atual é o de Desenvolvimento
+if (app.Environment.IsDevelopment())
+{
+    // Habilita o middleware que gera o arquivo JSON do Swagger
+    app.UseSwagger();
+
+    // Habilita a interface visual interativa do Swagger UI no navegador
+    app.UseSwaggerUI();
+}
+
+// Habilita o middleware para redirecionar requisições HTTP inseguras para HTTPS
+app.UseHttpsRedirection();
+
+// Mapeia o endpoint HTTP GET para consultar e retornar a lista de produtos
+app.MapGet("/api/produtos", (IProdutoServico servico, ILogger<Program> logger) => // 🟢 [ALTERADO]: Injeção do ILogger
+{
+    logger.LogInformation("Buscando listagem completa de produtos."); // 🟢 [NOVO - AULA 02]
+    var produtos = servico.ListarTodos(); // 🔹 [MANTIDO DA AULA 01]
+    return Results.Ok(produtos);         // 🔹 [MANTIDO DA AULA 01]
+})
+.WithName("ObterProdutos");
+
+
+
+// Mapeia o endpoint HTTP GET com parâmetro de rota para consultar um produto por GUID
+// GET /api/produtos/{id}
+app.MapGet("/api/produtos/{id:guid}", (Guid id, IProdutoServico servico, ILogger<Program> logger) => // 🟢 [ALTERADO]: Injeção do ILogger
+{
+    logger.LogInformation("Buscando produto com ID: {ProdutoId}", id); // 🟢 [NOVO - AULA 02]
+    var produto = servico.ObterPorId(id);
+
+    if (produto is null)
+    {
+        logger.LogWarning("Produto com ID {ProdutoId} não foi encontrado.", id); // 🟢 [NOVO - AULA 02]
+        return Results.NotFound(new { mensagem = "Produto não encontrado." });
+    }
+
+    return Results.Ok(produto);
+})
+.WithName("ObterProdutoPorId");
+
+
+// Mapeia o endpoint HTTP POST para cadastrar um novo produto
+app.MapPost("/api/produtos", (CriarProdutoRequest request, IProdutoServico servico) =>
+{
+    // Inicia bloco try para capturar eventuais falhas de validação de regras do domínio
+    try
+    {
+        // Envia os dados do DTO para a camada de serviço criar o produto
+        var produtoCriado = servico.Criar(request.Nome, request.Preco, request.Estoque);
+
+        // Retorna HTTP Status Code 201 (Created) indicando o caminho do novo recurso e o objeto no corpo
+        return Results.Created($"/api/produtos/{produtoCriado.Id}", produtoCriado);
+    }
+    // Captura as exceções de argumento inválido lançadas pela validação da entidade Produto
+    catch (ArgumentException ex)
+    {
+        // Retorna HTTP Status Code 400 (Bad Request) enviando o texto da mensagem de erro tratada
+        return Results.BadRequest(new { erro = ex.Message });
+    }
+})
+// Atribui um nome interno para identificação da rota
+.WithName("CriarProduto");
+
+// Inicia a execução do servidor web e escuta as requisições
+app.Run();

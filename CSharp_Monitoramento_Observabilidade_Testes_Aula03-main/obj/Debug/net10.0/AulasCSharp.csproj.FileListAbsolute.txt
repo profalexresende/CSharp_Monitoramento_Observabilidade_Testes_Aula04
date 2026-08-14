@@ -1,0 +1,195 @@
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\appsettings.Development.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\appsettings.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.staticwebassets.endpoints.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.exe
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.deps.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.runtimeconfig.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\AulasCSharp.pdb
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.csproj.AssemblyReference.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.AssemblyInfoInputs.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.AssemblyInfo.cs
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.csproj.CoreCompileInputs.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cs
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\scopedcss\bundle\AulasCSharp.styles.css
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSh.7588E729.Up2Date
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\refint\AulasCSharp.dll
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.pdb
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\AulasCSharp.genruntimeconfig.cache
+C:\Prof. Alex\FIAP\AulasCSharp\AulasCSharp\obj\Debug\net10.0\ref\AulasCSharp.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.csproj.AssemblyReference.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.AssemblyInfoInputs.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.AssemblyInfo.cs
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.csproj.CoreCompileInputs.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\refint\AulasCSharp.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.pdb
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\appsettings.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.staticwebassets.endpoints.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.exe
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.deps.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.runtimeconfig.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\AulasCSharp.pdb
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\scopedcss\bundle\AulasCSharp.styles.css
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSh.7588E729.Up2Date
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\AulasCSharp.genruntimeconfig.cache
+C:\Users\Professor\Documents\TESTE\CSharp_Monitoramento_Observabilidade_Testes_Aula01-main\obj\Debug\net10.0\ref\AulasCSharp.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\appsettings.Development.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\appsettings.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.staticwebassets.endpoints.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.exe
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.deps.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.runtimeconfig.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\AulasCSharp.pdb
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Api.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Exporter.Console.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Extensions.Hosting.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Instrumentation.AspNetCore.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\OpenTelemetry.Instrumentation.Http.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.AspNetCore.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Serilog.Sinks.File.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.csproj.AssemblyReference.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.AssemblyInfoInputs.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.AssemblyInfo.cs
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.csproj.CoreCompileInputs.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cs
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.sourcelink.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\scopedcss\bundle\AulasCSharp.styles.css
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\staticwebassets.build.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\staticwebassets.development.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\swae.build.ex.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSh.7588E729.Up2Date
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\refint\AulasCSharp.dll
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.pdb
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\AulasCSharp.genruntimeconfig.cache
+D:\CSharp_Monitoramento_Observabilidade_Testes_Aula02\obj\Debug\net10.0\ref\AulasCSharp.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\appsettings.Development.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\appsettings.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.staticwebassets.endpoints.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.exe
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.deps.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.runtimeconfig.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\AulasCSharp.pdb
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Exporter.Console.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Extensions.Hosting.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Instrumentation.AspNetCore.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\OpenTelemetry.Instrumentation.Http.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.csproj.AssemblyReference.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.AssemblyInfoInputs.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.AssemblyInfo.cs
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.csproj.CoreCompileInputs.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cs
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.MvcApplicationPartsAssemblyInfo.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\scopedcss\bundle\AulasCSharp.styles.css
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\staticwebassets.build.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\staticwebassets.development.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\swae.build.ex.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSh.7588E729.Up2Date
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\refint\AulasCSharp.dll
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.pdb
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\AulasCSharp.genruntimeconfig.cache
+C:\Prof. Alex\FIAP\aula04\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\obj\Debug\net10.0\ref\AulasCSharp.dll

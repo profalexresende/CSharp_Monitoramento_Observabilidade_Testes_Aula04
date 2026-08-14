@@ -1,0 +1,21 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "https": {
+      // Define o tipo de comando executado como um projeto .NET
+      "commandName": "Project",
+      // Exibe mensagens do dotnet run no console
+      "dotnetRunMessages": true,
+      // Abre o navegador padrão automaticamente ao pressionar F5 no Visual Studio
+      "launchBrowser": true,
+      // Define o caminho inicial da URL para direcionar direto à interface gráfica do Swagger
+      "launchUrl": "swagger",
+      // Configura as URLs e portas locais para execução em HTTP e HTTPS
+      "applicationUrl": "https://localhost:7290;http://localhost:5290",
+      "environmentVariables": {
+        // Define a variável de ambiente para que a API execute no modo de Desenvolvimento
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

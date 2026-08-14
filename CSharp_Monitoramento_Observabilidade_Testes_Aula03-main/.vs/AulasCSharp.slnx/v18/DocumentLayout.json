@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|d:\\csharp_monitoramento_observabilidade_testes_aula02\\aplica\u00E7\u00E3o\\middlewares\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|solutionrelative:aplica\u00E7\u00E3o\\middlewares\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|d:\\csharp_monitoramento_observabilidade_testes_aula02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|d:\\csharp_monitoramento_observabilidade_testes_aula02\\infraestrutura\\observabilidade\\aplicacaometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|solutionrelative:infraestrutura\\observabilidade\\aplicacaometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|d:\\csharp_monitoramento_observabilidade_testes_aula02\\infraestrutura\\health\\bancodadoshealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21A7DAC-6458-D9F4-492B-4EFC1925BA65}|AulasCSharp.csproj|solutionrelative:infraestrutura\\health\\bancodadoshealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T20:17:32.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AplicacaoMetricas.cs",
+              "DocumentMoniker": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Infraestrutura\\Observabilidade\\AplicacaoMetricas.cs",
+              "RelativeDocumentMoniker": "Infraestrutura\\Observabilidade\\AplicacaoMetricas.cs",
+              "ToolTip": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Infraestrutura\\Observabilidade\\AplicacaoMetricas.cs",
+              "RelativeToolTip": "Infraestrutura\\Observabilidade\\AplicacaoMetricas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T10:41:07.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Aplica\u00E7\u00E3o\\Middlewares\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "Aplica\u00E7\u00E3o\\Middlewares\\CorrelationIdMiddleware.cs",
+              "ToolTip": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Aplica\u00E7\u00E3o\\Middlewares\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "Aplica\u00E7\u00E3o\\Middlewares\\CorrelationIdMiddleware.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T20:16:41.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BancoDadosHealthCheck.cs",
+              "DocumentMoniker": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Infraestrutura\\Health\\BancoDadosHealthCheck.cs",
+              "RelativeDocumentMoniker": "Infraestrutura\\Health\\BancoDadosHealthCheck.cs",
+              "ToolTip": "D:\\CSharp_Monitoramento_Observabilidade_Testes_Aula02\\Infraestrutura\\Health\\BancoDadosHealthCheck.cs",
+              "RelativeToolTip": "Infraestrutura\\Health\\BancoDadosHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T20:14:41.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Prof. Alex\\FIAP\\aula04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D036EBE3-2B9A-A266-40BC-C3015D47C228}|CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\AulasCSharp.csproj|c:\\prof. alex\\fiap\\aula04\\csharp_monitoramento_observabilidade_testes_aula03-main\\dominio\\entidades\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D036EBE3-2B9A-A266-40BC-C3015D47C228}|CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\AulasCSharp.csproj|solutionrelative:csharp_monitoramento_observabilidade_testes_aula03-main\\dominio\\entidades\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|c:\\prof. alex\\fiap\\aula04\\tests\\aulascsharp.tests.unit\\dominio\\produtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|solutionrelative:tests\\aulascsharp.tests.unit\\dominio\\produtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|c:\\prof. alex\\fiap\\aula04\\tests\\aulascsharp.tests.unit\\aplicacao\\produtoservicotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|solutionrelative:tests\\aulascsharp.tests.unit\\aplicacao\\produtoservicotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|c:\\prof. alex\\fiap\\aula04\\tests\\aulascsharp.tests.unit\\aulascsharp.tests.unit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{093C8B89-7069-79B3-032E-7BC482CB71A0}|tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj|solutionrelative:tests\\aulascsharp.tests.unit\\aulascsharp.tests.unit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Prof. Alex\\FIAP\\aula04\\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\Dominio\\Entidades\\Produto.cs",
+              "RelativeDocumentMoniker": "CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\Dominio\\Entidades\\Produto.cs",
+              "ToolTip": "C:\\Prof. Alex\\FIAP\\aula04\\CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\Dominio\\Entidades\\Produto.cs*",
+              "RelativeToolTip": "CSharp_Monitoramento_Observabilidade_Testes_Aula03-main\\Dominio\\Entidades\\Produto.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T20:07:17.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutoTests.cs",
+              "DocumentMoniker": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\Dominio\\ProdutoTests.cs",
+              "RelativeDocumentMoniker": "tests\\AulasCSharp.Tests.Unit\\Dominio\\ProdutoTests.cs",
+              "ToolTip": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\Dominio\\ProdutoTests.cs",
+              "RelativeToolTip": "tests\\AulasCSharp.Tests.Unit\\Dominio\\ProdutoTests.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T20:05:48.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoServicoTests.cs",
+              "DocumentMoniker": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\Aplicacao\\ProdutoServicoTests.cs",
+              "RelativeDocumentMoniker": "tests\\AulasCSharp.Tests.Unit\\Aplicacao\\ProdutoServicoTests.cs",
+              "ToolTip": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\Aplicacao\\ProdutoServicoTests.cs",
+              "RelativeToolTip": "tests\\AulasCSharp.Tests.Unit\\Aplicacao\\ProdutoServicoTests.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T20:05:27.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AulasCSharp.Tests.Unit",
+              "DocumentMoniker": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj",
+              "RelativeDocumentMoniker": "tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj",
+              "ToolTip": "C:\\Prof. Alex\\FIAP\\aula04\\tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj",
+              "RelativeToolTip": "tests\\AulasCSharp.Tests.Unit\\AulasCSharp.Tests.Unit.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-14T20:04:45.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
